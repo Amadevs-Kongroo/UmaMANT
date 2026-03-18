@@ -1,0 +1,141 @@
+Order;Obtained;Ranking;Date;DateOrder;Race;Track;Distance 
+107;TRUE;G3;Year 1, Jul 2;1.0702;Hakodate Junior Stakes;Turf;Sprint
+115;TRUE;G3;Year 1, Aug 2;1.0802;Niigata Junior Stakes;Turf;Mile
+117;TRUE;G3;Year 1, Sep 1;1.0901;Sapporo Junior Stakes;Turf;Mile
+118;TRUE;G3;Year 1, Sep 1;1.0901;Kokura Junior Stakes;Turf;Sprint
+123;TRUE;G3;Year 1, Oct 1;1.1001;Saudi Arabia Royal Cup;Turf;Mile
+124;TRUE;G3;Year 1, Oct 2;1.1002;Artemis Stakes;Turf;Mile
+62;TRUE;G2;Year 1, Nov 1;1.1101;Keio Hai Junior Stakes;Turf;Sprint
+64;TRUE;G2;Year 1, Nov 1;1.1101;Daily Hai Junior Stakes;Turf;Mile
+125;TRUE;G3;Year 1, Nov 1;1.1101;Fantasy Stakes;Turf;Sprint
+129;TRUE;G3;Year 1, Nov 2;1.1102;Tokyo Sports Hai Junior Stakes;Turf;Mile
+130;TRUE;G3;Year 1, Nov 2;1.1102;Kyoto Junior Stakes;Turf;Medium
+21;TRUE;G1;Year 1, Dec 1;1.1201;Hanshin Juvenile Fillies;Turf;Mile
+22;TRUE;G1;Year 1, Dec 1;1.1201;Asahi Hai Futurity Stakes;Turf;Mile
+24;TRUE;G1;Year 1, Dec 2;1.1202;Hopeful Stakes;Turf;Medium
+69;TRUE;G3;Year 2, Jan 1;2.0101;Shinzan Kinen;Turf;Mile
+70;TRUE;G3;Year 2, Jan 1;2.0101;Fairy Stakes;Turf;Mile
+72;TRUE;G3;Year 2, Jan 1;2.0101;Keisei Hai;Turf;Medium
+75;TRUE;G3;Year 2, Feb 1;2.0201;Kisaragi Sho;Turf;Mile
+77;TRUE;G3;Year 2, Feb 1;2.0201;Queen Cup;Turf;Mile
+78;TRUE;G3;Year 2, Feb 1;2.0201;Kyodo News Hai;Turf;Mile
+36;FALSE;G2;Year 2, Mar 1;2.0301;Tulip Sho;Turf;Mile
+37;TRUE;G2;Year 2, Mar 1;2.0301;Yayoi Sho;Turf;Medium
+39;FALSE;G2;Year 2, Mar 1;2.0301;Fillies' Revue;Turf;Sprint
+41;TRUE;G2;Year 2, Mar 2;2.0302;Spring Stakes;Turf;Mile
+86;TRUE;G3;Year 2, Mar 2;2.0302;Falcon Stakes;Turf;Sprint
+87;TRUE;G3;Year 2, Mar 2;2.0302;Flower Cup;Turf;Mile
+88;TRUE;G3;Year 2, Mar 2;2.0302;Mainichi Hai;Turf;Mile
+4;TRUE;G1;Year 2, Apr 1;2.0401;Oka Sho;Turf;Mile
+5;TRUE;G1;Year 2, Apr 1;2.0401;Satsuki Sho;Turf;Medium
+44;TRUE;G2;Year 2, Apr 1;2.0401;New Zealand Trophy;Turf;Mile
+82;TRUE;G3;Year 2, Apr 1;2.0401;Arlington Cup;Turf;Mile
+46;TRUE;G2;Year 2, Apr 2;2.0402;Flora Stakes;Turf;Medium
+47;TRUE;G2;Year 2, Apr 2;2.0402;Aoba Sho;Turf;Medium
+7;TRUE;G1;Year 2, May 1;2.0501;NHK Mile Cup;Turf;Mile
+48;TRUE;G2;Year 2, May 1;2.0501;Kyoto Shimbun Hai;Turf;Medium
+9;TRUE;G1;Year 2, May 2;2.0502;Japanese Oaks;Turf;Medium
+10;TRUE;G1;Year 2, May 2;2.0502;Japanese Derby;Turf;Medium
+95;TRUE;G3;Year 2, May 2;2.0502;Aoi Stakes;Turf;Sprint
+11;TRUE;G1;Year 2/3, Jun 1;2.0601;Yasuda Kinen;Turf;Mile
+96;TRUE;G3;Year 2/3, Jun 1;2.0601;Naruo Kinen;Turf;Medium
+97;TRUE;G3;Year 2/3, Jun 1;2.0601;Mermaid Stakes;Turf;Medium
+98;TRUE;G3;Year 2/3, Jun 1;2.0601;Epsom Cup;Turf;Mile
+12;TRUE;G1;Year 2/3, Jun 2;2.0602;Takarazuka Kinen;Turf;Medium
+99;TRUE;G3;Year 2, Jun 2;2.0602;Unicorn Stakes;Dirt;Mile
+100;TRUE;G3;Year 2/3, Jun 2;2.0602;Hakodate Sprint Stakes;Turf;Sprint
+29;TRUE;G1;Year 2, Jul 1;2.0701;Japan Dirt Derby;Dirt;Medium
+101;TRUE;G3;Year 2/3, Jul 1;2.0701;CBC Sho;Turf;Sprint
+102;TRUE;G3;Year 2, Jul 1;2.0701;Radio Nikkei Sho;Turf;Mile
+103;TRUE;G3;Year 2/3, Jul 1;2.0701;Procyon Stakes;Dirt;Sprint
+104;TRUE;G3;Year 2/3, Jul 1;2.0701;Tanabata Sho;Turf;Medium
+105;TRUE;G3;Year 2/3, Jul 1;2.0701;Hakodate Kinen;Turf;Medium
+106;TRUE;G3;Year 2/3, Jul 2;2.0702;Chukyo Kinen;Turf;Mile
+108;TRUE;G3;Year 2/3, Jul 2;2.0702;Ibis Summer Dash;Turf;Sprint
+109;TRUE;G3;Year 2/3, Jul 2;2.0702;Queen Stakes;Turf;Mile
+110;TRUE;G3;Year 2/3, Aug 1;2.0801;Kokura Kinen;Turf;Medium
+111;TRUE;G3;Year 2, Aug 1;2.0801;Leopard Stakes;Dirt;Mile
+112;TRUE;G3;Year 2/3, Aug 1;2.0801;Sekiya Kinen;Turf;Mile
+113;TRUE;G3;Year 2/3, Aug 1;2.0801;Elm Stakes;Dirt;Mile
+51;TRUE;G2;Year 2/3, Aug 2;2.0802;Sapporo Kinen;Turf;Medium
+114;TRUE;G3;Year 2/3, Aug 2;2.0802;Kitakyushu Kinen;Turf;Sprint
+116;TRUE;G3;Year 2/3, Aug 2;2.0802;Keeneland Cup;Turf;Sprint
+52;TRUE;G2;Year 2/3, Sep 1;2.0901;Centaur Stakes;Turf;Sprint
+53;TRUE;G2;Year 2, Sep 1;2.0901;Rose Stakes;Turf;Mile
+119;TRUE;G3;Year 2/3, Sep 1;2.0901;Niigata Kinen;Turf;Medium
+120;TRUE;G3;Year 2, Sep 1;2.0901;Shion Stakes;Turf;Medium
+121;TRUE;G3;Year 2/3, Sep 1;2.0901;Keisei Hai Autumn Handicap;Turf;Mile
+13;TRUE;G1;Year 2/3, Sep 2;2.0902;Sprinters Stakes;Turf;Sprint
+54;TRUE;G2;Year 2, Sep 2;2.0902;St. Lite Kinen;Turf;Medium
+55;FALSE;G2;Year 2, Sep 2;2.0902;Kobe Shimbun Hai;Turf;Medium
+56;TRUE;G2;Year 2/3, Sep 2;2.0902;All Comers;Turf;Medium
+122;TRUE;G3;Year 2/3, Sep 2;2.0902;Sirius Stakes;Dirt;Medium
+57;TRUE;G2;Year 2/3, Oct 1;2.1001;Mainichi Okan;Turf;Mile
+58;TRUE;G2;Year 2/3, Oct 1;2.1001;Kyoto Daishoten;Turf;Medium
+59;TRUE;G2;Year 2/3, Oct 1;2.1001;Fuchu Umamusume Stakes;Turf;Mile
+14;FALSE;G1;Year 2, Oct 2;2.1002;Shuka Sho;Turf;Medium
+15;TRUE;G1;Year 2, Oct 2;2.1002;Kikuka Sho;Turf;Long
+16;TRUE;G1;Year 2/3, Oct 2;2.1002;Tenno Sho (Autumn);Turf;Medium
+60;TRUE;G2;Year 2/3, Oct 2;2.1002;Fuji Stakes;Turf;Mile
+61;TRUE;G2;Year 2/3, Oct 2;2.1002;Swan Stakes;Turf;Sprint
+17;TRUE;G1;Year 2/3, Nov 1;2.1101;Queen Elizabeth II Cup;Turf;Medium
+26;TRUE;G1;Year 2/3, Nov 1;2.1101;JBC Classic;Dirt;Medium
+27;FALSE;G1;Year 2/3, Nov 1;2.1101;JBC Sprint;Dirt;Sprint
+28;TRUE;G1;Year 2/3, Nov 1;2.1101;JBC Ladies Classic;Dirt;Mile
+63;TRUE;G2;Year 2/3, Nov 1;2.1101;Republica Argentina;Turf;Long
+126;TRUE;G3;Year 2/3, Nov 1;2.1101;Miyako Stakes;Dirt;Mile
+127;TRUE;G3;Year 2/3, Nov 1;2.1101;Musashino Stakes;Dirt;Mile
+128;TRUE;G3;Year 2/3, Nov 1;2.1101;Fukushima Kinen;Turf;Medium
+18;TRUE;G1;Year 2/3, Nov 2;2.1102;Mile Championship;Turf;Mile
+19;TRUE;G1;Year 2/3, Nov 2;2.1102;Japan Cup;Turf;Medium
+131;TRUE;G3;Year 2, Nov 2;2.1102;Keihan Hai;Turf;Sprint
+20;TRUE;G1;Year 2/3, Dec 1;2.1201;Champions Cup;Dirt;Mile
+65;TRUE;G2;Year 2/3, Dec 1;2.1201;Stayers Stakes;Turf;Long
+132;TRUE;G3;Year 2/3, Dec 1;2.1201;Challenge Cup;Turf;Medium
+133;TRUE;G3;Year 2/3, Dec 1;2.1201;Chunichi Shimbun Hai;Turf;Medium
+134;TRUE;G3;Year 2/3, Dec 1;2.1201;Capella Stakes;Dirt;Sprint
+135;TRUE;G3;Year 2/3, Dec 1;2.1201;Turquoise Stakes;Turf;Mile
+23;TRUE;G1;Year 2/3, Dec 2;2.1202;Arima Kinen;Turf;Long
+25;FALSE;G1;Year 2/3, Dec 2;2.1202;Tokyo Daishoten;Dirt;Medium
+66;FALSE;G2;Year 2/3, Dec 2;2.1202;Hanshin Cup;Turf;Sprint
+31;TRUE;G2;Year 3, Jan 1;3.0101;Nikkei Shinshun Hai;Turf;Medium
+67;TRUE;G3;Year 3, Jan 1;3.0101;Kyoto Kimpai;Turf;Mile
+68;TRUE;G3;Year 3, Jan 1;3.0101;Nakayama Kimpai;Turf;Medium
+71;TRUE;G3;Year 3, Jan 1;3.0101;Aichi Hai;Turf;Medium
+32;TRUE;G2;Year 3, Jan 2;3.0102;Tokai Stakes;Dirt;Mile
+33;TRUE;G2;Year 3, Jan 2;3.0102;American JCC;Turf;Medium
+73;TRUE;G3;Year 3, Jan 2;3.0102;Silk Road Stakes;Turf;Sprint
+74;TRUE;G3;Year 3, Jan 2;3.0102;Negishi Stakes;Dirt;Sprint
+34;TRUE;G2;Year 3, Feb 1;3.0201;Kyoto Kinen;Turf;Medium
+76;TRUE;G3;Year 3, Feb 1;3.0201;Tokyo Shimbun Hai;Turf;Mile
+1;FALSE;G1;Year 3, Feb 2;3.0202;February Stakes;Dirt;Mile
+35;TRUE;G2;Year 3, Feb 2;3.0202;Nakayama Kinen;Turf;Mile
+79;TRUE;G3;Year 3, Feb 2;3.0202;Kyoto Umamusume Stakes;Turf;Sprint
+80;TRUE;G3;Year 3, Feb 2;3.0202;Diamond Stakes;Turf;Long
+81;TRUE;G3;Year 3, Feb 2;3.0202;Kokura Daishoten;Turf;Mile
+83;TRUE;G3;Year 3, Feb 2;3.0202;Hankyu Hai;Turf;Sprint
+38;TRUE;G2;Year 3, Mar 1;3.0301;Kinko Sho;Turf;Medium
+84;TRUE;G3;Year 3, Mar 1;3.0301;Ocean Stakes;Turf;Sprint
+85;TRUE;G3;Year 3, Mar 1;3.0301;Nakayama Umamusume Stakes;Turf;Mile
+2;TRUE;G1;Year 3, Mar 2;3.0302;Takamatsunomiya Kinen;Turf;Sprint
+3;TRUE;G1;Year 3, Mar 2;3.0302;Osaka Hai;Turf;Medium
+40;TRUE;G2;Year 3, Mar 2;3.0302;Hanshin Daishoten;Turf;Long
+42;TRUE;G2;Year 3, Mar 2;3.0302;Nikkei Sho;Turf;Long
+89;TRUE;G3;Year 3, Mar 2;3.0302;March Stakes;Dirt;Mile
+43;TRUE;G2;Year 3, Apr 1;3.0401;Hanshin Umamusume Stakes;Turf;Mile
+90;TRUE;G3;Year 3, Apr 1;3.0401;Lord Derby Challenge Trophy;Turf;Mile
+91;TRUE;G3;Year 3, Apr 1;3.0401;Antares Stakes;Dirt;Mile
+6;TRUE;G1;Year 3, Apr 2;3.0402;Tenno Sho (Spring);Turf;Long
+45;FALSE;G2;Year 3, Apr 2;3.0402;Milers Cup;Turf;Mile
+92;FALSE;G3;Year 3, Apr 2;3.0402;Fukushima Umamusume Stakes;Turf;Mile
+8;TRUE;G1;Year 3, May 1;3.0501;Victoria Mile;Turf;Mile
+49;TRUE;G2;Year 3, May 1;3.0501;Keio Hai Spring Cup;Turf;Sprint
+93;TRUE;G3;Year 3, May 1;3.0501;Niigata Daishoten;Turf;Medium
+50;TRUE;G2;Year 3, May 2;3.0502;Meguro Kinen;Turf;Long
+94;TRUE;G3;Year 3, May 2;3.0502;Heian Stakes;Dirt;Medium
+30;FALSE;G1;Year 3, Jun 2;3.0602;Teio Sho;Dirt;Medium
+136;TRUE;EX;BAKUSHIN;4;URA Finale Sprint Finals;Turf;Sprint
+137;TRUE;EX;BAKUSHIN;4;URA Finale Mile Finals;Turf;Mile
+138;TRUE;EX;BAKUSHIN;4;URA Finale Medium Finales;Turf;Medium
+139;TRUE;EX;BAKUSHIN;4;URA Finale Long Finals;Turf;Long
+140;TRUE;EX;BAKUSHIN;4;URA Finale Dirt Finals;Dirt;Mile
